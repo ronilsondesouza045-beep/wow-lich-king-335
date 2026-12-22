@@ -24,4 +24,6 @@ window.WOW_CONFIG = {
   gmguardRepoUrl: 'https://github.com/ronilsondesouza045-beep/wow-lich-king-335',
   gmguardRequestUrl: 'https://discord.gg/3b4Bhp7Yr',
 
-  // Realmlist exibido no site (ex.: "set realmlist 
+  // Realmlist exibido no site (ex.: "set realmlist logon.seuservidor.com")
+  realmlist: ''
+};
