@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GMGuard — Anti-cheat e proteção para GMs | WotLK 3.3.5a</title>
+  <meta name="description" content="GMGuard: log de comandos de GM no Discord, Freeze + Guarda para abuso de .learn, log de itens com ícone e anti-PQR invisível em duelos, arenas e battlegrounds.">
+  <meta name="theme-color" content="#060b11">
+  <link rel="canonical" href="https://ronilsondesouza045-beep.github.io/wow-lich-king-335/gmguard.html">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="World of Warcraft 3.3.5a - Início">
+        <span class="brand-icon"><img src="assets/img/icons/achievement_boss_lichking.jpg" alt="" width="44" height="44"></span>
+        <span class="brand-text"><strong>WOTLK 3.3.5a</strong><span>World of Warcraft</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="index.html#masmorras">Masmorras</a>
+        <a href="index.html#dragoes-pandas">Dragões &amp; Pandas</a>
+        <a href="index.html#galeria">Galeria</a>
+        <a href="gmguard.html" class="is-active">GMGuard</a>
+        <a href="download.html">Download</a>
+        <a href="politica.html">Política</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm" href="#" data-cfg-link="discordUrl" target="_blank" rel="noopener">Discord</a>
+        <a class="btn btn-gold btn-sm" href="download.html">Jogar Agora</a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-controls="mainNav" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image:url('assets/img/fall-lich-king.webp')"></div>
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Início</a> <span>/</span> <span>GMGuard</span></div>
+        <h1>GMGuard: proteção <em>real</em> para o seu servidor</h1>
+        <p>Log de comandos de GM no Discord, punição justa com Freeze + Guarda, registro de itens e um guarda invisível anti-PQR. Feito para servidores privados sérios — e para GMs que respeitam os jogadores.</p>
+        <div class="hero-actions" style="margin-top:26px">
+          <a class="btn btn-gold btn-lg" href="#" data-cfg-link="gmguardRequestUrl" target="_blank" rel="noopener">Pedir o GMGuard no Discord</a>
+          <a class="btn btn-ice btn-lg" href="politica.html#gms">Política para GMs</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="recursos">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Recursos</span>
+          <h2>O que o GMGuard faz pelo seu <em>reino</em></h2>
+          <p>Tudo integrado: watcher externo + script Eluna no worldserver + bot do Discord com embeds organizados. Sem ban automático injusto e com evidências registradas.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon"><img src="assets/img/icons/spell_arcane_arcane01.jpg" alt="" loading="lazy"></div>
+            <h3>Log de Comandos GM</h3>
+            <p>Todo comando executado por conta GM level 2 ou 3 vira um embed no Discord: hora, GM, conta, comando e alvo. GM level 4 (dono) não gera log. Comandos repetitivos de ticket podem ser silenciados.</p>
+          </article>
+          <article class="feature-card" data-reveal data-delay="1">
+            <div class="feature-icon"><img src="assets/img/icons/spell_frost_frostnova.jpg" alt="" loading="lazy"></div>
+            <h3>Freeze + Guarda</h3>
+            <p>Se um GM level 2/3 usar <code>.learn</code> em personagem de jogador, as duas contas são congeladas com a aura Freeze. Um único NPC guarda aparece na cena, fala uma vez e qualquer GM level 4 online é teleportado na hora.</p>
+          </article>
+          <article class="feature-card" data-reveal data-delay="2">
+            <div class="feature-icon"><img src="assets/img/icons/ability_rogue_shadowstep.jpg" alt="" loading="lazy"></div>
+            <h3>Anti-PQR invisível</h3>
+            <p>O guarda invisível observa duelos, arenas e battlegrounds sem aparecer e sem atrapalhar. Analisa cadência entre skills + rotação repetida e só alerta com certeza alta. Duelo normal não gera log.</p>
+          </article>
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon"><img src="assets/img/icons/inv_sword_39.jpg" alt="" loading="lazy"></div>
+            <h3>Log de Itens</h3>
+            <p>.additem e .additemset são liberados, mas quando um GM level 2/3 adiciona item em personagem de jogador, o Discord recebe nome, ID, quantidade, qualidade, iLvl, dano/armor, link do Wowhead e o ícone do item.</p>
+          </article>
+          <article class="feature-card" data-reveal data-delay="1">
+            <div class="feature-icon"><img src="assets/img/icons/spell_fire_frostresistancetotem.jpg" alt="" loading="lazy"></div>
+            <h3>Sniffer de Addons</h3>
+            <p>Mensagens de addon com prefixos suspeitos de bot/rotação (PQR, auto-rotate, autocast e outros) são registradas e bloqueadas, com alerta no Discord.</p>
+          </article>
+          <article class="feature-card" data-reveal data-delay="2">
+            <div class="feature-icon"><img src="assets/img/icons/inv_ore_adamantium.jpg" alt="" loading="lazy"></div>
+            <h3>Instalador Automático</h3>
+            <p>Um único .bat encontra a pasta do servidor, aplica o NPC guarda no banco WORLD, instala o Lua, configura o Discord com o token do bot, limpa logs antigos, inicia watcher + bridge e cria o auto-start do Windows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="tiles">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Quadrinhos GMGuard</span>
+          <h2>Você está usando <em>PQR</em>? Você está usando <em>hack</em>?</h2>
+          <p>Os quadradinhos do GMGuard usam arte e ícones reais do jogo para mostrar o que o sistema detecta — tudo organizado em cards, dentro do mapa do servidor.</p>
+        </div>
+        <div class="tiles-grid">
+          <figure class="tile" data-reveal>
+            <div class="tile-media"><img src="assets/img/tiles/tile-pqr.webp" alt="Você está usando PQR — card do GMGuard" loading="lazy"></div>
+            <figcaption><strong>Você está usando PQR</strong><span>Detectado por cadência travada + rotação repetida, com alta certeza.</span></figcaption>
+          </figure>
+          <figure class="tile" data-reveal data-delay="1">
+            <div class="tile-media"><img src="assets/img/tiles/tile-hack.webp" alt="Você está usando hack — card do GMGuard" loading="lazy"></div>
+            <figcaption><strong>Você está usando hack</strong><span>Movimento, teleporte e velocidade fora do padrão são bloqueados e logados.</span></figcaption>
+          </figure>
+          <figure class="tile" data-reveal data-delay="2">
+            <div class="tile-media"><img src="assets/img/tiles/tile-guard.webp" alt="Freeze + Guarda — card do GMGuard" loading="lazy"></div>
+            <figcaption><strong>Freeze + Guarda</strong><span>1 aviso, 2 contas congeladas e o GM level 4 trazido ao local na hora.</span></figcaption>
+          </figure>
+          <figure class="tile" data-reveal>
+            <div class="tile-media"><img src="assets/img/tiles/tile-gmlog.webp" alt="GM Log — card do GMGuard" loading="lazy"></div>
+            <figcaption><strong>GM Log</strong><span>Transparência total: comandos de GM level 2/3 registrados no Discord.</span></figcaption>
+          </figure>
+          <figure class="tile" data-reveal data-delay="1">
+            <div class="tile-media"><img src="assets/img/tiles/tile-item.webp" alt="Item registrado — card do GMGuard" loading="lazy"></div>
+            <figcaption><strong>Item registrado</strong><span>Cada item dado em personagem não-GM com ícone, ID e link.</span></figcaption>
+          </figure>
+          <figure class="tile" data-reveal data-delay="2">
+            <div class="tile-media"><img src="assets/img/tiles/tile-rotation.webp" alt="Anti-PQR ativo — card do GMGuard" loading="lazy"></div>
+            <figcaption><strong>Anti-PQR ativo</strong><span>Guarda invisível em duelos, arenas e BG — sem atrapalhar o jogo.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Como funciona</span>
+          <h2>Três camadas trabalhando <em>juntas</em></h2>
+        </div>
+        <div class="flow">
+          <article class="flow-item" data-reveal>
+            <h3>1 · Watcher externo</h3>
+            <p>Lê o <code>Logs\Server.log</code> em tempo real, identifica comandos GM level 2/3, registra logs e aplica as regras de <code>.learn</code> e <code>.additem</code> consultando os bancos auth e characters.</p>
+          </article>
+          <article class="flow-item" data-reveal data-delay="1">
+            <h3>2 · Script Lua (Eluna)</h3>
+            <p>Roda dentro do worldserver: congela/descongela contas, spawna o NPC guarda, teleporta o GM level 4, analisa duelos/arenas/BG pelo polling de recursos e skills e bloqueia addons suspeitos.</p>
+          </article>
+          <article class="flow-item" data-reveal data-delay="2">
+            <h3>3 · Bridge do Discord</h3>
+            <p>Lê a fila de logs no banco e envia embeds coloridos com emoji, hora, autor, comando, alvo, detalhes, ícone do item e nomes das skills — tudo organizado em um canal só.</p>
+          </article>
+        </div>
+        <div class="notice-box" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3L12 3z"/><path d="M12 9v5M12 17.5v.5"/></svg>
+          <span><strong>Transparência:</strong> o GMGuard não pune jogadores automaticamente por PQR — ele apenas registra e avisa no Discord com alta certeza. O congelamento só acontece quando um GM level 2/3 abusa de <code>.learn</code> em personagem que não é GM. Veja todos os detalhes na <a href="politica.html#gms">Política para GMs e Donos de Servidores</a>.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="limites">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Limites &amp; regras</span>
+          <h2>O que o GMGuard faz — e o que <em>não</em> faz</h2>
+        </div>
+        <div class="policy-card" data-reveal>
+          <table>
+            <thead>
+              <tr><th>Situação</th><th>GMGuard</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>GM level 2/3 usa comando qualquer</td><td>Registra no Discord (exceto comandos de ticket configurados como silenciosos).</td></tr>
+              <tr><td>GM level 4 (dono) usa comando</td><td>Não registra nada e não aplica punição.</td></tr>
+              <tr><td>GM level 2/3 usa <code>.learn</code> em personagem não-GM</td><td>Congela as 2 contas, spawna 1 guarda com 1 aviso e teleporta GM level 4 online. Sem ban.</td></tr>
+              <tr><td>GM level 2/3 usa <code>.additem</code> em personagem não-GM</td><td>Não pune. Registra o item com nome, ID, qualidade, ícone, link e atributos.</td></tr>
+              <tr><td>GM adiciona item no próprio personagem ou em conta GM</td><td>Não registra nada e não acontece nada.</td></tr>
+              <tr><td>Jogador usando rotação automática (PQR) em duelo/arena/BG</td><td>Analisa em silêncio e envia alerta ao Discord somente com cadência + rotação (alta certeza). Não pune automaticamente.</td></tr>
+              <tr><td>Duelo, arena ou BG normal</td><td>Nenhum log é gerado.</td></tr>
+              <tr><td>Addon com prefixo suspeito de bot</td><td>Registra alerta e bloqueia a mensagem de addon.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <img class="cta-bg" src="assets/img/dungeons/dungeon-ulduar.webp" alt="" loading="lazy">
+          <h2>Quer o GMGuard no seu <em>servidor</em>?</h2>
+          <p>Fale com a administração no Discord para receber o instalador automático e o token do bot configurado. Leia antes a política para GMs e donos de servidores.</p>
+          <div class="cta-actions">
+            <a class="btn btn-gold btn-lg" href="#" data-cfg-link="gmguardRequestUrl" target="_blank" rel="noopener">Pedir no Discord</a>
+            <a class="btn btn-ice btn-lg" href="politica.html#gms">Ler política para GMs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-icon"><img src="assets/img/icons/achievement_boss_lichking.jpg" alt="" width="44" height="44"></span>
+            <span class="brand-text"><strong>WOTLK 3.3.5a</strong><span>World of Warcraft</span></span>
+          </a>
+          <p>Servidor privado brasileiro de World of Warcraft 3.3.5a — Wrath of the Lich King. Comunidade, PvP, PvE, bosses customizados e proteção GMGuard.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Servidor</h4>
+          <a href="index.html#masmorras">Masmorras &amp; raides</a>
+          <a href="index.html#dragoes-pandas">Dragões &amp; Pandas</a>
+          <a href="index.html#galeria">Screenshots reais</a>
+          <a href="index.html#video">Vídeo de instalação</a>
+        </div>
+        <div class="footer-col">
+          <h4>Jogadores</h4>
+          <a href="download.html">Baixar o jogo</a>
+          <a href="download.html#android">Cliente Android</a>
+          <a href="download.html#faq">Dúvidas frequentes</a>
+          <a href="#" data-cfg-link="discordUrl" target="_blank" rel="noopener">Discord oficial</a>
+        </div>
+        <div class="footer-col">
+          <h4>GMs &amp; Legal</h4>
+          <a href="gmguard.html">GMGuard</a>
+          <a href="politica.html">Política do site</a>
+          <a href="politica.html#privacidade">Privacidade</a>
+          <a href="politica.html#gms">Política para GMs</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> World of Warcraft 3.3.5a — Wrath of the Lich King · Servidor privado</span>
+        <span><a href="politica.html">Termos, privacidade e política para GMs</a></span>
+      </div>
+      <p class="footer-disclaimer">
+        Este é um projeto de fãs e comunidade, sem afiliação, patrocínio ou aprovação da Blizzard Entertainment.
+        World of Warcraft, Wrath of the Lich King e imagens relacionadas são marcas e propriedades intelectuais da Blizzard Entertainment.
+        As imagens do jogo são de uso ilustrativo em contexto de fã-site.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
